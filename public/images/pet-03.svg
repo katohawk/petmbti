@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Pet placeholder 03</title>
+  <desc id="desc">Warm abstract pet illustration placeholder.</desc>
+  <rect width="640" height="640" rx="48" fill="#f6eddf"/>
+  <circle cx="130" cy="170" r="70" fill="#d96f43"/>
+  <path d="M156 398c0-114 74-206 164-206s164 92 164 206v34c0 60-74 96-164 96s-164-36-164-96z" fill="#397d7a"/>
+  <path d="M190 214 254 122l30 116zm196 24 34-116 70 92z" fill="#7a4d68"/>
+  <ellipse cx="282" cy="356" rx="18" ry="20" fill="#2f261f"/>
+  <ellipse cx="382" cy="356" rx="18" ry="20" fill="#2f261f"/>
+  <path d="M320 424c24 18 48 18 72 0" fill="none" stroke="#2f261f" stroke-width="14" stroke-linecap="round"/>
+  <text x="320" y="578" text-anchor="middle" font-family="Arial" font-size="38" font-weight="800" fill="#397d7a">SAMB</text>
+</svg>
+

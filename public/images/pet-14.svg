@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Pet placeholder 14</title>
+  <desc id="desc">Warm abstract pet illustration placeholder.</desc>
+  <rect width="640" height="640" rx="48" fill="#fff8ec"/>
+  <circle cx="154" cy="466" r="94" fill="#d7c1d2"/>
+  <path d="M176 350c0-98 64-178 144-178s144 80 144 178v54c0 66-64 106-144 106s-144-40-144-106z" fill="#d96f43"/>
+  <path d="M208 202 268 116l32 102zm172 16 32-102 60 86z" fill="#397d7a"/>
+  <circle cx="284" cy="338" r="16" fill="#2f261f"/>
+  <circle cx="368" cy="338" r="16" fill="#2f261f"/>
+  <path d="M304 394c18 16 40 16 58 0" fill="none" stroke="#2f261f" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="578" text-anchor="middle" font-family="Arial" font-size="38" font-weight="800" fill="#a94724">ICPT</text>
+</svg>
+

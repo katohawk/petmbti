@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Pet placeholder 05</title>
+  <desc id="desc">Warm abstract pet illustration placeholder.</desc>
+  <rect width="640" height="640" rx="48" fill="#fff8ef"/>
+  <path d="M94 506c52-72 92-116 164-116h124c76 0 120 48 164 116z" fill="#b9d0a8"/>
+  <path d="M184 336c0-92 62-166 136-166s136 74 136 166v54c0 64-62 104-136 104s-136-40-136-104z" fill="#a94724"/>
+  <path d="M216 198 270 118l32 96zm162 16 32-96 54 80z" fill="#6f8f72"/>
+  <circle cx="282" cy="328" r="15" fill="#2f261f"/>
+  <circle cx="366" cy="328" r="15" fill="#2f261f"/>
+  <path d="M302 382c20 18 44 18 64 0" fill="none" stroke="#2f261f" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="578" text-anchor="middle" font-family="Arial" font-size="38" font-weight="800" fill="#a94724">SCPB</text>
+</svg>
+

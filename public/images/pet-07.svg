@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Pet placeholder 07</title>
+  <desc id="desc">Warm abstract pet illustration placeholder.</desc>
+  <rect width="640" height="640" rx="48" fill="#fff3df"/>
+  <path d="M90 182c54-46 118-70 196-64 126 10 230 112 244 238 8 74-18 138-62 186H174c-58-52-84-122-68-204 8-44 24-86-16-156z" fill="#e8d7bd"/>
+  <path d="M176 356c0-96 66-174 148-174s148 78 148 174v48c0 66-66 106-148 106s-148-40-148-106z" fill="#7a4d68"/>
+  <path d="M210 206 270 122l32 100zm178 16 32-100 60 84z" fill="#397d7a"/>
+  <circle cx="286" cy="346" r="16" fill="#fffaf2"/>
+  <circle cx="374" cy="346" r="16" fill="#fffaf2"/>
+  <path d="M304 400c20 16 44 16 64 0" fill="none" stroke="#fffaf2" stroke-width="13" stroke-linecap="round"/>
+  <text x="320" y="578" text-anchor="middle" font-family="Arial" font-size="38" font-weight="800" fill="#7a4d68">SCMB</text>
+</svg>
+
