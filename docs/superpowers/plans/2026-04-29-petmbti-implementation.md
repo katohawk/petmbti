@@ -18,7 +18,7 @@
 - `src/components/*`: client-side quiz and result components.
 - `src/lib/personality.ts`: questions, scoring, profiles, and report generation.
 - `tests/personality.test.ts`: regression tests for scoring and report helpers.
-- `public/images/pet-01.svg` through `public/images/pet-16.svg`: initial placeholder image set.
+- `public/images/pet-01.jpg` through `public/images/pet-16.jpg`: generated 2D cartoon pet image set matched to the personality types.
 
 ## Tasks
 
@@ -59,4 +59,3 @@
 - [ ] Run `npm test`.
 - [ ] Run `npm run build`.
 - [ ] Start the local dev server and verify the app loads.
-

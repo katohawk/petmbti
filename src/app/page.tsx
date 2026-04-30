@@ -21,12 +21,11 @@ export default function HomePage() {
         </div>
         <div className="hero-visual" aria-label="Pet personality test illustration">
           <Image
-            src="/images/pet-01.svg"
+            src="/images/pet-01.jpg"
             alt="Warm pet illustration placeholder"
             width={520}
             height={520}
             priority
-            unoptimized
           />
         </div>
       </section>
@@ -68,7 +67,6 @@ export default function HomePage() {
                 alt={`${profile.type} ${profile.name}`}
                 width={92}
                 height={92}
-                unoptimized
               />
               <div>
                 <strong>{profile.type}</strong>

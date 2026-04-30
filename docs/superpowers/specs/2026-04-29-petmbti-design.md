@@ -36,7 +36,7 @@ The site uses Next.js App Router with TypeScript. UI state stays client-side for
 - `src/app/api/create-checkout-session/route.ts`: creates Stripe Checkout Sessions.
 - `src/app/success/page.tsx`: verifies paid sessions and renders full report.
 - `src/app/api/stripe/webhook/route.ts`: fulfills paid orders by email.
-- `public/images/pet-*.svg`: 16 initial placeholder images.
+- `public/images/pet-*.jpg`: 16 generated 2D cartoon pet images matched to the personality types.
 
 ## Error Handling
 
@@ -45,4 +45,3 @@ If Stripe or Resend environment variables are missing, the app returns clear set
 ## Verification
 
 Core scoring and report generation are covered by Node test runner tests. Delivery verification includes `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, and a local browser check against the running Next.js server.
-

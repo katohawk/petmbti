@@ -102,7 +102,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "guest-arrives",
     text: "When a new person visits your home, what does your pet usually do first?",
-    image: "/images/pet-01.svg",
+    image: "/images/pet-01.jpg",
     options: [
       { text: "Runs over to greet them", detail: "They want contact, attention, and a quick read of the visitor.", scores: { S: 3, B: 1, P: 1 } },
       { text: "Watches before deciding", detail: "They prefer a little distance before joining in.", scores: { I: 2, M: 2, T: 1 } },
@@ -113,7 +113,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "new-toy",
     text: "You bring out a toy your pet has never seen before. What happens?",
-    image: "/images/pet-02.svg",
+    image: "/images/pet-02.jpg",
     options: [
       { text: "They jump in immediately", detail: "Unknown things are exciting, not suspicious.", scores: { A: 3, P: 2, B: 1 } },
       { text: "They circle and sniff first", detail: "Curious, but they want more information.", scores: { A: 1, M: 2, T: 1 } },
@@ -124,7 +124,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "walk-route",
     text: "If a walk or activity route changes, your pet is most likely to:",
-    image: "/images/pet-03.svg",
+    image: "/images/pet-03.jpg",
     options: [
       { text: "Explore the new route eagerly", detail: "Every corner is worth checking.", scores: { A: 3, B: 2, P: 1 } },
       { text: "Accept it, but slow down", detail: "They need time to build a new mental map.", scores: { A: 1, M: 2, T: 1 } },
@@ -135,7 +135,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "alone-time",
     text: "When you are busy and cannot play, what does your pet do?",
-    image: "/images/pet-04.svg",
+    image: "/images/pet-04.jpg",
     options: [
       { text: "Keeps asking for attention", detail: "They use sound, movement, or eye contact to pull you back in.", scores: { S: 2, P: 3, B: 1 } },
       { text: "Finds something to do alone", detail: "They can explore a window, bed, or toy by themselves.", scores: { I: 2, A: 1, M: 1 } },
@@ -146,7 +146,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "food-change",
     text: "How does your pet respond to a new food or treat?",
-    image: "/images/pet-05.svg",
+    image: "/images/pet-05.jpg",
     options: [
       { text: "Tastes it right away", detail: "Novel flavor is part of the fun.", scores: { A: 2, B: 2, P: 1 } },
       { text: "Sniffs for a long time", detail: "They evaluate scent and texture carefully.", scores: { M: 2, T: 2 } },
@@ -157,7 +157,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "other-pets",
     text: "When your pet meets another animal, what is most common?",
-    image: "/images/pet-06.svg",
+    image: "/images/pet-06.jpg",
     options: [
       { text: "They invite interaction", detail: "They quickly move into social or play mode.", scores: { S: 3, P: 2, B: 1 } },
       { text: "They keep polite distance", detail: "They can share space without rushing contact.", scores: { I: 1, M: 2, T: 1 } },
@@ -168,7 +168,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "training",
     text: "What training style works best for your pet?",
-    image: "/images/pet-07.svg",
+    image: "/images/pet-07.jpg",
     options: [
       { text: "Fast, playful mini-sessions", detail: "The lighter the rhythm, the more engaged they become.", scores: { P: 3, S: 1, A: 1 } },
       { text: "Quiet repetition", detail: "Structure helps them understand faster.", scores: { M: 2, C: 2 } },
@@ -179,7 +179,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "noise",
     text: "A sudden loud sound happens. Your pet usually:",
-    image: "/images/pet-08.svg",
+    image: "/images/pet-08.jpg",
     options: [
       { text: "Goes to investigate", detail: "Curiosity is stronger than worry.", scores: { A: 2, B: 3 } },
       { text: "Freezes and observes", detail: "They collect information before moving.", scores: { M: 2, T: 1 } },
@@ -190,7 +190,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "favorite-day",
     text: "Which day would your pet probably love most?",
-    image: "/images/pet-09.svg",
+    image: "/images/pet-09.jpg",
     options: [
       { text: "Visitors, attention, and activity", detail: "A lively room lifts their mood.", scores: { S: 3, P: 1 } },
       { text: "A new place to explore", detail: "Fresh experiences are the highlight.", scores: { A: 3, B: 1 } },
@@ -201,7 +201,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "attention",
     text: "When your pet wants attention, how do they ask?",
-    image: "/images/pet-10.svg",
+    image: "/images/pet-10.jpg",
     options: [
       { text: "They vocalize or paw at you", detail: "Their needs are easy to read.", scores: { S: 2, P: 1, B: 2 } },
       { text: "They bring a toy", detail: "Play is their bridge to connection.", scores: { S: 2, P: 3 } },
@@ -212,7 +212,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "vet",
     text: "At the vet, groomer, or another unfamiliar service setting, your pet is:",
-    image: "/images/pet-11.svg",
+    image: "/images/pet-11.jpg",
     options: [
       { text: "Nervous but cooperative with you", detail: "Your presence is their stabilizer.", scores: { S: 1, T: 3, C: 1 } },
       { text: "Busy exploring the room", detail: "Sniffing and looking around lower uncertainty.", scores: { A: 2, B: 1, M: 1 } },
@@ -223,7 +223,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "sleep",
     text: "Where does your pet choose to rest?",
-    image: "/images/pet-12.svg",
+    image: "/images/pet-12.jpg",
     options: [
       { text: "Beside you or near the family", detail: "Closeness helps them sleep deeply.", scores: { S: 3, T: 1 } },
       { text: "A high or watchful spot", detail: "They like to understand the room.", scores: { I: 1, A: 1, M: 2, B: 1 } },
@@ -234,7 +234,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "problem-solving",
     text: "When a toy is stuck or a door will not open, your pet tends to:",
-    image: "/images/pet-13.svg",
+    image: "/images/pet-13.jpg",
     options: [
       { text: "Keep trying alone", detail: "They act first and wait less.", scores: { I: 1, A: 2, B: 3 } },
       { text: "Ask you for help", detail: "They know humans can be part of the solution.", scores: { S: 3, P: 1 } },
@@ -245,7 +245,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "affection",
     text: "How does your pet show affection?",
-    image: "/images/pet-14.svg",
+    image: "/images/pet-14.jpg",
     options: [
       { text: "Big, physical greetings", detail: "Their affection is easy to see.", scores: { S: 2, P: 2, B: 1 } },
       { text: "Quietly leaning or settling near you", detail: "Low-drama closeness is still closeness.", scores: { S: 1, M: 2, T: 1 } },
@@ -256,7 +256,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "routine-change",
     text: "If the daily routine changes, such as meal or walk time, your pet:",
-    image: "/images/pet-15.svg",
+    image: "/images/pet-15.jpg",
     options: [
       { text: "Clearly reminds you of the schedule", detail: "They remember rhythm well.", scores: { C: 3, B: 1 } },
       { text: "Feels uneasy but can wait", detail: "Clear signals help them settle.", scores: { C: 2, T: 2 } },
@@ -267,7 +267,7 @@ export const QUESTIONS: QuizQuestion[] = [
   {
     id: "energy",
     text: "What is your pet's daily energy pattern?",
-    image: "/images/pet-16.svg",
+    image: "/images/pet-16.jpg",
     options: [
       { text: "Bursts of play, then fast recharge", detail: "Joy arrives directly and visibly.", scores: { P: 3, B: 1 } },
       { text: "Steady and predictable", detail: "A reliable rhythm suits them best.", scores: { C: 2, M: 2 } },
@@ -366,7 +366,7 @@ for (const first of ["S", "I"] as const) {
 }
 
 PERSONALITY_TYPES.forEach((type, index) => {
-  typeImageMap.set(type, `/images/pet-${String(index + 1).padStart(2, "0")}.svg`);
+  typeImageMap.set(type, `/images/pet-${String(index + 1).padStart(2, "0")}.jpg`);
 });
 
 export function isPersonalityType(value: string | null | undefined): value is PersonalityType {
@@ -431,7 +431,7 @@ export function getProfile(type: PersonalityType): PersonalityProfile {
     type,
     name,
     tagline: `${energy.short}, ${novelty.short}, ${expression.short}, ${pressure.short}`,
-    image: typeImageMap.get(type) ?? "/images/pet-01.svg",
+    image: typeImageMap.get(type) ?? "/images/pet-01.jpg",
     freeSummary: `${name} pets are shaped by four stable tendencies: ${energy.description} ${novelty.description} ${expression.description} ${pressure.description}`,
     strengths: traits.map((trait) => trait.strength),
     careTips: traits.map((trait) => trait.care),
@@ -527,4 +527,3 @@ function buildReport(
     ]
   };
 }
-

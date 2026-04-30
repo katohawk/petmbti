@@ -134,12 +134,11 @@ export function QuizApp() {
             </form>
             <Image
               className="intro-image"
-              src="/images/pet-09.svg"
+              src="/images/pet-09.jpg"
               alt="Pet test placeholder illustration"
               width={520}
               height={520}
               priority
-              unoptimized
             />
           </div>
         </section>
@@ -171,7 +170,6 @@ export function QuizApp() {
             alt="Question placeholder illustration"
             width={420}
             height={420}
-            unoptimized
           />
           <div className="answer-list" role="radiogroup" aria-label={question.text}>
             {question.options.map((option, index) => (

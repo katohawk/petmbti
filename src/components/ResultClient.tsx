@@ -17,6 +17,10 @@ type StoredResult = {
   breakdown?: AxisBreakdown[];
 };
 
+const STORED_RESULT_KEY = "petmbti:lastResult";
+let cachedStoredResultRaw: string | null | undefined;
+let cachedStoredResult: StoredResult | null = null;
+
 type ResultClientProps = {
   initialType?: string;
   initialPetName?: string;
@@ -31,7 +35,7 @@ export function ResultClient({
   const stored = useSyncExternalStore(
     subscribeToStoredResult,
     readStoredResult,
-    () => null
+    getServerStoredResult
   );
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
@@ -115,7 +119,6 @@ export function ResultClient({
           width={460}
           height={460}
           priority
-          unoptimized
         />
       </section>
 
@@ -203,16 +206,30 @@ function readStoredResult(): StoredResult | null {
     return null;
   }
 
-  const raw = window.localStorage.getItem("petmbti:lastResult");
+  const raw = window.localStorage.getItem(STORED_RESULT_KEY);
+
+  if (raw === cachedStoredResultRaw) {
+    return cachedStoredResult;
+  }
+
+  cachedStoredResultRaw = raw;
 
   if (!raw) {
+    cachedStoredResult = null;
     return null;
   }
 
   try {
-    return JSON.parse(raw) as StoredResult;
+    cachedStoredResult = JSON.parse(raw) as StoredResult;
+    return cachedStoredResult;
   } catch {
-    window.localStorage.removeItem("petmbti:lastResult");
+    window.localStorage.removeItem(STORED_RESULT_KEY);
+    cachedStoredResultRaw = null;
+    cachedStoredResult = null;
     return null;
   }
+}
+
+function getServerStoredResult() {
+  return null;
 }

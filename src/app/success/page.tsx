@@ -79,7 +79,6 @@ export default async function SuccessPage({ searchParams }: SuccessPageProps) {
           width={460}
           height={460}
           priority
-          unoptimized
         />
       </section>
 
